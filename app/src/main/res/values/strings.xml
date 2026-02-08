@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">SOS Guardian</string>
+    <string name="notification_channel_alerts">SOS Alerts</string>
+    <string name="notification_channel_service">Background Services</string>
+    <string name="shake_detection_active">Shake detection active</string>
+    <string name="shake_detection_running">Listening for shake gesture</string>
+    <string name="notification_sos_alert">Alert sent to %1$d contact(s)</string>
+    <string name="sos_alert_title">Emergency alert sent</string>
+    <string name="no_contacts_configured">Add emergency contacts to use this feature.</string>
+    <string name="no_primary_contact_configured">Set a primary contact to enable auto calling.</string>
+    <string name="invalid_phone_number">Enter a valid phone number for this contact.</string>
+    <string name="location_unavailable">Location unavailable</string>
+    <string name="share_location_chooser_title">Share emergency location</string>
+    <string name="permissions_required">Permissions required to continue.</string>
+</resources>
